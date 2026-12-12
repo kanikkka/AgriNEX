@@ -1,0 +1,171 @@
+{
+  "app": {
+    "name": "AgriNEX",
+    "tagline": "Smarter Farming. Better Markets. Higher Profits.",
+    "subtitle": "AI-Powered Agriculture Intelligence & Smart Supply Chain Platform",
+    "region": "Punjab, India",
+    "currency": "₹",
+    "unit_quintal": "Quintal",
+    "unit_km": "km"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "search_placeholder": "Search crops, Punjab mandis, storage, services...",
+    "notifications": "Notifications",
+    "light_mode": "Light Mode",
+    "dark_mode": "Dark Mode",
+    "language": "Language"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "price_prediction": "AI Price Prediction",
+    "mandi_intelligence": "Mandi Intelligence",
+    "transportation": "Transportation",
+    "quality_assessment": "Quality Assessment",
+    "storage": "Storage Management",
+    "assistant": "Farmer Assistant",
+    "notifications": "Notifications",
+    "profile": "Profile & Settings"
+  },
+  "crops": {
+    "wheat": "Wheat",
+    "rice": "Rice (Paddy/Basmati)",
+    "potato": "Potato",
+    "onion": "Onion"
+  },
+  "home": {
+    "hero_badge": "Built for Punjab's Farmers, FPOs & Agri Supply Chains",
+    "hero_title": "Maximize Every Quintal from Harvest to Mandi Sale",
+    "hero_desc": "AgriNEX combines LSTM + Attention price forecasting, real-time Punjab mandi net-profit comparisons, OSRM transport pooling, AI grain quality grading, and cold-storage discovery in Punjabi, Hindi, and English.",
+    "cta_start": "Launch Farmer Dashboard",
+    "cta_explore": "Explore 7 Core Modules",
+    "journey_title": "End-to-End Decision Support Journey",
+    "stats_mandis": "Punjab Mandis Covered",
+    "stats_crops": "Core Rabi & Kharif Crops",
+    "stats_horizon": "7–14 Day AI Forecast Horizon",
+    "stats_languages": "Full Native Languages"
+  },
+  "dashboard": {
+    "welcome": "Sat Sri Akal",
+    "overview": "Your Personalized Farm-to-Mandi Intelligence Overview",
+    "kpi_best_mandi": "Top Net-Profit Mandi",
+    "kpi_predicted_peak": "7–14 Day Forecast Peak",
+    "kpi_est_profit": "Estimated Net Profit",
+    "kpi_weather": "Field Weather & Fire Risk",
+    "selected_crops": "Your Active Crops & Quantities",
+    "recent_activities": "Recent Supply Chain Activities",
+    "quick_actions": "Quick Decision Tools",
+    "data_freshness": "Data Source & Freshness"
+  },
+  "prediction": {
+    "title": "AI Crop Price Prediction (7–14 Days)",
+    "subtitle": "Chronologically validated PyTorch LSTM + Bahdanau Attention & Gradient-Boosted Regression models trained on Punjab Agmarknet & weather signals.",
+    "select_crop": "Select Crop",
+    "select_mandi": "Select Target Mandi",
+    "horizon": "Forecast Horizon",
+    "days_7": "7 Days",
+    "days_14": "14 Days",
+    "run_forecast": "Generate AI Forecast",
+    "best_selling_day": "Recommended Best Selling Day",
+    "model_metrics": "Chronological Validation Metrics (No Data Leakage)",
+    "confidence_note": "Prediction Confidence & Limitations",
+    "disclaimer": "Forecasts reflect historical mandi trends, MSP floors, weather, and seasonal festival demand. Sudden policy changes or unseasonal storms may cause variance."
+  },
+  "mandi": {
+    "title": "Smart Mandi Intelligence & Net Profit Comparison",
+    "subtitle": "Compare live/latest Punjab Mandi Board & Agmarknet modal prices against MSP, festival demand spikes, and transport costs.",
+    "quantity_qtl": "Quantity to Sell (Quintals)",
+    "msp_reference": "Government MSP Reference",
+    "festival_demand": "Festival & Seasonal Demand Signal",
+    "arhti_note": "Mandi Commission & Fee Transparency (Punjab APMC Norms)",
+    "net_profit": "Estimated Net Profit",
+    "gross_revenue": "Gross Revenue",
+    "total_cost": "Transport + Mandi Charges",
+    "recommendation": "Sell vs. Hold Recommendation"
+  },
+  "transport": {
+    "title": "Transportation Optimization & Tractor-Trolley Pooling",
+    "subtitle": "Real road routing via OSRM, live diesel rate integration, labour/toll inputs, and shared FPO trolley pooling.",
+    "origin": "Farm / Village Location",
+    "destination": "Destination Mandi",
+    "quantity": "Load Quantity (Quintals)",
+    "diesel_price": "Diesel Price (₹/Litre)",
+    "vehicle_type": "Vehicle / Trolley Type",
+    "labour_cost": "Loading/Unloading Labour (₹)",
+    "toll_cost": "Toll & Market Entry Charges (₹)",
+    "calculate_route": "Calculate OSRM Route & Net Profit",
+    "pooling_title": "Shared Tractor-Trolley Pooling Board",
+    "create_pool": "Post Shared Trolley Request",
+    "join_pool": "Join Pool & Split Cost"
+  },
+  "quality": {
+    "title": "AI Crop Quality Assessment & Dockage Transparency",
+    "subtitle": "Upload grain/produce imagery for visual defect & color grading, paired with calibrated moisture meter input per FCI/Agmark standards.",
+    "upload_image": "Upload Produce / Grain Image (JPG, PNG, WEBP)",
+    "moisture_pct": "Measured Grain Moisture (%) — Digital Meter Input",
+    "moisture_disclaimer": "Important: Optical camera images cannot measure internal grain moisture. Enter reading from a calibrated moisture meter.",
+    "analyze_btn": "Run Quality Assessment",
+    "grade": "Assigned Quality Grade",
+    "dockage": "Transparent Dockage & Deduction Breakdown",
+    "records_title": "Digital Quality Certificates"
+  },
+  "storage": {
+    "title": "Smart Warehouse & Cold-Storage Management",
+    "subtitle": "Discover Punjab cold storages and dry warehouses, estimate holding costs, monitor IoT chamber telemetry, and submit booking requests.",
+    "crop_filter": "Filter by Crop Compatibility",
+    "district_filter": "Filter by District",
+    "book_storage": "Request Storage Booking",
+    "iot_telemetry": "IoT Chamber Telemetry Status",
+    "cost_estimator": "Storage Holding Cost & Price-Gain Estimator"
+  },
+  "assistant": {
+    "title": "Multilingual Farmer Assistant (Voice, WhatsApp & IVR)",
+    "subtitle": "Low-bandwidth friendly agricultural advisor in Punjabi, Hindi, and English with browser speech recognition and WhatsApp/IVR gateway status.",
+    "ask_placeholder": "Ask about wheat mandi rates, best selling day, storage, or weather...",
+    "send": "Ask AgriNEX",
+    "voice_start": "Speak in Punjabi / Hindi / English",
+    "voice_stop": "Stop Listening",
+    "whatsapp_card": "WhatsApp & IVR Toll-Free Integration",
+    "low_bandwidth": "Low-Bandwidth Lite Mode Active"
+  },
+  "auth": {
+    "login_title": "Sign In to AgriNEX",
+    "register_title": "Create Farmer / FPO Account",
+    "email": "Email Address",
+    "phone": "Mobile Number (+91)",
+    "password": "Password",
+    "full_name": "Full Name",
+    "role": "Account Role",
+    "village": "Village / Town",
+    "district": "District (Punjab)",
+    "land_acres": "Farm Size (Acres)",
+    "submit_login": "Sign In",
+    "submit_register": "Create Account"
+  },
+  "common": {
+    "loading": "Loading authentic agricultural data...",
+    "save": "Save Changes",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "status": "Status",
+    "actions": "Actions",
+    "source": "Source",
+    "updated": "Last Updated",
+    "no_data": "No records found matching your criteria."
+  },
+  "footer": {
+    "about_text": "AgriNEX empowers Punjab's farmers and FPOs with transparent AI price forecasts, net-profit mandi routing, quality grading, and cold-storage access.",
+    "contact_heading": "Platform Support",
+    "contact_note": "Configure official support email and helpline in environment settings before production deployment.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "rights": "AgriNEX Platform. Built for Transparent Agricultural Supply Chains."
+  }
+}

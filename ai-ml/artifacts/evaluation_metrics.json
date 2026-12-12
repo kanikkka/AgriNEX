@@ -1,0 +1,42 @@
+{
+  "wheat": {
+    "model": "PyTorch LSTM + Bahdanau Attention",
+    "baseline": "GradientBoostingRegressor",
+    "split_method": "Chronological 80/20 Split",
+    "lstm_mae_inr": 57.63,
+    "lstm_rmse_inr": 62.63,
+    "lstm_mape_pct": 2.24,
+    "directional_accuracy_pct": 59.3,
+    "baseline_day7_mape_pct": 1.33
+  },
+  "rice": {
+    "model": "PyTorch LSTM + Bahdanau Attention",
+    "baseline": "GradientBoostingRegressor",
+    "split_method": "Chronological 80/20 Split",
+    "lstm_mae_inr": 41.2,
+    "lstm_rmse_inr": 48.74,
+    "lstm_mape_pct": 1.71,
+    "directional_accuracy_pct": 67.9,
+    "baseline_day7_mape_pct": 1.05
+  },
+  "potato": {
+    "model": "PyTorch LSTM + Bahdanau Attention",
+    "baseline": "GradientBoostingRegressor",
+    "split_method": "Chronological 80/20 Split",
+    "lstm_mae_inr": 65.86,
+    "lstm_rmse_inr": 79.94,
+    "lstm_mape_pct": 4.45,
+    "directional_accuracy_pct": 41.6,
+    "baseline_day7_mape_pct": 2.36
+  },
+  "onion": {
+    "model": "PyTorch LSTM + Bahdanau Attention",
+    "baseline": "GradientBoostingRegressor",
+    "split_method": "Chronological 80/20 Split",
+    "lstm_mae_inr": 65.35,
+    "lstm_rmse_inr": 79.97,
+    "lstm_mape_pct": 3.17,
+    "directional_accuracy_pct": 60.8,
+    "baseline_day7_mape_pct": 2.23
+  }
+}

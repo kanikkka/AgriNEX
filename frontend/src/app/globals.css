@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gurmukhi:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #FFFFFF;
+  --bg-subtle: #EAF5ED;
+  --card-bg: #FFFFFF;
+  --text-main: #24352A;
+  --brand-green: #176B3A;
+  --brand-orange: #F28C28;
+}
+
+.dark {
+  --bg-page: #0D1A12;
+  --bg-subtle: #14261B;
+  --card-bg: #14261B;
+  --text-main: #ECF5EE;
+  --brand-green: #259B56;
+  --brand-orange: #F28C28;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: 'Inter', 'Noto Sans Devanagari', 'Noto Sans Gurmukhi', system-ui, sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Custom utility classes strictly aligned to 60% White, 30% Green (#176B3A), 10% Orange (#F28C28) */
+.btn-primary {
+  @apply bg-[#176B3A] hover:bg-[#11532D] text-white font-semibold px-4 py-2.5 rounded-lg transition-colors inline-flex items-center justify-center gap-2 disabled:opacity-50;
+}
+.btn-orange {
+  @apply bg-[#F28C28] hover:bg-[#D97719] text-white font-semibold px-4 py-2.5 rounded-lg transition-colors inline-flex items-center justify-center gap-2 disabled:opacity-50;
+}
+.btn-outline {
+  @apply border border-[#176B3A] text-[#176B3A] dark:text-[#6EE79E] dark:border-[#3A7D54] hover:bg-[#EAF5ED] dark:hover:bg-[#1D3526] font-medium px-4 py-2 rounded-lg transition-colors inline-flex items-center justify-center gap-2;
+}
+.agri-card {
+  @apply bg-white dark:bg-[#14261B] border border-[#D4E8DA] dark:border-[#233D2D] rounded-xl shadow-sm;
+}
+.agri-input {
+  @apply w-full rounded-lg border border-[#C3DEC9] dark:border-[#2C4B38] bg-white dark:bg-[#0D1A12] px-3.5 py-2.5 text-sm text-[#24352A] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#176B3A];
+}
